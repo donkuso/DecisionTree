@@ -17,6 +17,7 @@ Claude AI (Anthropic) - Used for debugging CSV loading issues, particularly:
   * Identifying and resolving the BOM (Byte Order Mark) encoding error with utf-8-sig
   * Debugging the @staticmethod decorator issue in the Record class
   * Fixing KeyError issues related to CSV column name mismatches
+
 Online sources:
 https://refactoring.guru/design-patterns/strategy
 Other:
