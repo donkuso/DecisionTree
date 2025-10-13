@@ -15,7 +15,7 @@ class ParentStategy():
         Placeholder to be implemented by subclasses (Entropy or Gini).
         Calculates impurity for a single list of records.
         """
-        raise NotImplementedError("Subclasses must implement impurity()")
+        raise NotImplementedError("Subclasses must implement impurity")
 
     
     def calculate(self, partitions):
